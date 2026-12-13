@@ -16,7 +16,6 @@ It answers the first questions you ask when traffic or errors look wrong — *wh
 - `bash`
 - `awk`, `sort`, `uniq`, `head`, `curl`
 
-No external packages or language runtimes are needed.
 
 ## Usage
 
