@@ -30,7 +30,6 @@ chmod +x analyze-logs.sh
 ./analyze-logs.sh /var/log/nginx/access.log
 ```
 
-If the default log file is missing, the script downloads a public sample Nginx access log with `curl` so the analyzer can be tried without a server.
 
 ## Example output
 
@@ -100,6 +99,3 @@ Because Nginx records the request and user agent as quoted strings containing sp
 - **Not a log platform.** For high-volume or retained logs, Loki, Elasticsearch, or a hosted logging service is the right tool; this script is for quick offline triage.
 - **Planned improvements:** `--since` / `--until` filtering, `--json` output, configurable top-N, and a Prometheus textfile mode so results can be graphed in Grafana alongside other host and service metrics.
 
-## License
-
-MIT
